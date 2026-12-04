@@ -1,0 +1,9 @@
+.DS_Store
+
+__pycache__/
+*.py[cod]
+
+raw/
+out/
+output/
+transcript_utf8.txt
